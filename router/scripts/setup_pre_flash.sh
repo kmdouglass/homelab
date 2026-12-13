@@ -19,12 +19,10 @@ uci set dropbear.@dropbear[0].RootPasswordAuth="off"
 uci commit
 
 # Install Opkg packages, such as firmware for wireless cards
-# ath9k-htc-firmware  Atheros firmware
 # kmod-ath9k          Atheros kernel module
 # wpad                WPA2-PSK supplicant
 opkg update
 opkg install \
-     ath9k-htc-firmware \
      kmod-ath9k \
      wpad
 
